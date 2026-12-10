@@ -154,6 +154,7 @@ vim.lsp.enable({
 	"postgres-lsp",
 	"ols",
 	"yaml-lsp",
+	"pyright",
 })
 
 require("keymaps")
